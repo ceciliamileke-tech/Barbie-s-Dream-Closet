@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barbie's Fashion Blog</title>
+    <style>
+        /* Configurações Gerais do Closet */
+        body {
+            background-color: #FFB6C1; /* Rosa claro de fundo */
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Topo do Blog (Cabideiro Principal) */
+        header {
+            background-color: #FF1493; /* Rosa Choque Icônico */
+            color: #FFFFFF;
+            text-align: center;
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 24px;
+            border-radius: 20px;
+            box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.15);
+            border: 4px solid #FF69B4;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            text-shadow: 2px 2px #C71585;
+        }
+
+        header p {
+            margin: 10px 0 0 0;
+            font-style: italic;
+            font-size: 1.1em;
+        }
+
+        /* Guarda-Roupa / Vitrine de Posts */
+        main {
+            background-color: #FFF0F5; /* Rosa Lavanda suave para o fundo interno */
+            color: #183C63;
+            max-width: 800px;
+            margin: 0 auto 40px auto;
+            padding: 20px;
+            border-radius: 20px;
+            box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.1);
+            border: 4px solid #FF69B4;
+        }
+
+        /* Cada Look (Artigo do Closet) */
+        article {
+            display: flex;
+            background-color: #FFFFFF;
+            margin-bottom: 24px;
+            padding: 20px;
+            border-radius: 15px;
+            border: 2px dashed #FF1493; /* Efeito costura de roupa */
+            align-items: center;
+            box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.05);
+        }
+
+        /* Miniatura das Roupas / Modelos */
+        img {
+            width: 100px;
+            height: 100px;
+            object-fit: cover;
+            border-radius: 12px;
+            border: 3px solid #FF69B4;
+            margin-right: 20px;
+        }
+
+        /* Textos e Detalhes dos Looks */
+        div {
+            flex: 1;
+        }
+
+        h2 {
+            color: #FF1493;
+            margin-top: 0;
+            margin-bottom: 6px;
+            font-size: 1.4em;
+        }
+
+        .artigo-autor {
+            font-weight: bold;
+            color: #C71585;
+            margin-bottom: 8px;
+            font-size: 0.9em;
+        }
+
+        p {
+            color: #444444;
+            line-height: 1.5;
+            margin-bottom: 15px;
+        }
+
+        /* Botões de Feedback de Estilo (Amei / Combinou) */
+        button {
+            background-color: #FFFFFF;
+            border: 2px solid #FF1493;
+            color: #FF1493;
+            padding: 8px 14px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-weight: bold;
+            margin-right: 10px;
+            font-size: 0.9em;
+            transition: all 0.2s ease-in-out;
+        }
+
+        button:hover {
+            background-color: #FFE4E1;
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Barbie's Dream Closet</h1>
+        <p>Compartilhando tendências, combinações e os melhores looks direto do meu closet!</p>
+    </header>
+
+    <main>
+        <article>
+            <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=300" 
+                 alt="Look fashion rosa neon com acessórios brilhantes">
+            <div>
+                <h2>Look 01: Glamour de Passarela</h2>
+                <p class="artigo-autor">Por: Barbie Malibu</p>
+                <p>Para abrir o novo blog, montei esse visual rosa vibrante perfeito para uma noite especial! Combinei com óculos escuros e uma bolsa cintilante.</p>
+                <button>❤️ <span>0</span></button>
+                <button>✨ <span>0</span></button>
+            </div>
+        </article>
+
+        <article>
+            <img src="https://images.unsplash.com/photo-1485968579580-b6d095142e6e?w=300" 
+                 alt="Patins vintage cor de rosa e visual esporte urbano chique">
+            <div>
+                <h2>Look 02: Casual Malibu Skate</h2>
+                <p class="artigo-autor">Por: Barbie Casual</p>
+                <p>Um look super descontraído com direito aos meus patins retrô cor-de-rosa! Perfeito para uma tarde ensolarada andando pelo calçadão.</p>
+                <button>❤️ <span>0</span></button>
+                <button>✨ <span>0</span></button>
+            </div>
+        </article>
+
+        <article>
+            <img src="https://images.unsplash.com/photo-1566174053879-31528523f8ae?w=300" 
+                 alt="Vestido de princesa rosa rodado para festa de gala">
+            <div>
+                <h2>Look 03: Vestido de Baile de Gala</h2>
+                <p class="artigo-autor">Por: Barbie Hollywood</p>
+                <p>O clássico vestido de princesa rodado com tule e muito brilho! Perfeito para o tapete vermelho e grandes comemorações no castelo.</p>
+                <button>❤️ <span>0</span></button>
+                <button>✨ <span>0</span></button>
+            </div>
+        </article>
+
+        <article>
+            <img src="https://images.unsplash.com/photo-1612336307429-8a898d10e223?w=300" 
+                 alt="Vestido leve rosa com estampas florais para o verão">
+            <div>
+                <h2>Look 04: Primavera-Verão Floral</h2>
+                <p class="artigo-autor">Por: Barbie Sweet</p>
+                <p>Um vestido super leve e fresco com estampas de flores em tons pastéis. Ideal para um piquenique romântico ou um chá da tarde com as amigas.</p>
+                <button>❤️ <span>0</span></button>
+                <button>✨ <span>0</span></button>
+            </div>
+        </article>
+
+        <article>
+            <img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=300" 
+                 alt="Vestido rosa moderno e geométrico no estilo alta costura">
+            <div>
+                <h2>Look 05: Alta Costura Futurista</h2>
+                <p class="artigo-autor">Por: Barbie Fashionista</p>
+                <p>Inovando o closet com cortes geométricos modernos e um tom de rosa metalizado marcante. O que acharam dessa aposta para as semanas de moda?</p>
+                <button>❤️ <span>0</span></button>
+                <button>✨ <span>0</span></button>
+            </div>
+        </article>
+    </main>
+
+    <script>
+        // Mapeia todos os botões de interação do guarda-roupa
+        const botoes = document.querySelectorAll("button");
+
+        botoes.forEach(function(botao) {
+            let curtiu = false; // Controle individual para cada botão
+
+            botao.addEventListener("click", botaoClicado);
+
+            function botaoClicado() {
+                console.log("Look interagido!");
+                let texto = botao.querySelector("span");
+
+                if (curtiu === false) {
+                    texto.textContent++;
+                    curtiu = true;
+                    // Estilo visual de botão ativado
+                    botao.style.backgroundColor = "#FF1493";
+                    botao.style.color = "#FFFFFF";
+                } else {
+                    texto.textContent--;
+                    curtiu = false;
+                    // Retorna ao estilo original desativado
+                    botao.style.backgroundColor = "#FFFFFF";
+                    botao.style.color = "#FF1493";
+                }
+            }
+        });
+    </script>
+</body>
+</html>
